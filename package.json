@@ -1,0 +1,61 @@
+{
+	"name": "n8n-nodes-best-tempmail",
+	"version": "0.1.0",
+	"description": "n8n node for Best Temp Mail: create disposable inboxes, wait for email, and read verification codes and links.",
+	"license": "MIT",
+	"homepage": "https://best-tempmail.com/api",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"temp mail",
+		"disposable email",
+		"email testing",
+		"otp",
+		"verification code"
+	],
+	"author": {
+		"name": "Best Temp Mail",
+		"email": "support@best-tempmail.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/mbilalawan926-sys/n8n-nodes-best-tempmail.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo",
+		"!dist/package.json"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/BestTempMailApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/BestTempMail/BestTempMail.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.5.4",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"engines": {
+		"node": ">=20.15"
+	}
+}
