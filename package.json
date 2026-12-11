@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-best-tempmail",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for Best Temp Mail: create disposable inboxes, wait for email, and read verification codes and links.",
 	"license": "MIT",
 	"homepage": "https://best-tempmail.com/api",
